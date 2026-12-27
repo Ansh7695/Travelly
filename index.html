@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Travely - Explore India &amp; Nepal</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: Travely
+  * Template URL: https://bootstrapmade.com/travely-bootstrap-travel-template/
+  * Updated: Dec 16 2026 with Bootstrap v5.3.9
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div
+      class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.webp" alt=""> -->
+        <h1 class="sitename">Travely</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="terms-privacy.html">Terms &amp; Privacy</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted" href="destinations.html">Get Started</a>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Travel Hero Section -->
+    <section id="travel-hero" class="travel-hero section dark-background">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-8">
+            <div class="hero-content" data-aos="zoom-in" data-aos-delay="200">
+              <span class="badge-tag"><i class="bi bi-compass"></i> Incredible India &amp; Nepal</span>
+              <h1>Journey Beyond<br>the Ordinary</h1>
+              <p>Discover the snow-capped passes of Leh-Ladakh, sacred shrines of Kedarnath, golden beaches of Goa,
+                valleys of Kashmir, and Himalayan wonders of Nepal.</p>
+              <div class="d-flex justify-content-center gap-3 mt-4">
+                <a href="destinations.html" class="btn-explore"><i class="bi bi-arrow-right-circle me-2"></i>Begin Your
+                  Trip</a>
+                <a href="#featured-tours" class="btn-browse">Browse Packages</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row justify-content-center mt-5">
+          <div class="col-xl-10 col-lg-12">
+            <div class="search-bar" data-aos="fade-up" data-aos-delay="300">
+              <form action="destinations.html" method="get">
+                <div class="row g-2 align-items-end">
+                  <div class="col-lg col-md-6">
+                    <label for="destination">Destination</label>
+                    <div class="input-icon">
+                      <i class="bi bi-geo-alt"></i>
+                      <input type="text" name="destination" id="destination" class="form-control"
+                        placeholder="Ladakh, Goa, Kashmir..." required="">
+                    </div>
+                  </div>
+                  <div class="col-lg col-md-6">
+                    <label for="check-in">Arrival Date</label>
+                    <div class="input-icon">
+                      <i class="bi bi-calendar-event"></i>
+                      <input type="date" name="checkin" id="check-in" class="form-control" required="">
+                    </div>
+                  </div>
+                  <div class="col-lg col-md-6">
+                    <label for="check-out">Departure Date</label>
+                    <div class="input-icon">
+                      <i class="bi bi-calendar-check"></i>
+                      <input type="date" name="checkout" id="check-out" class="form-control" required="">
+                    </div>
+                  </div>
+                  <div class="col-lg-auto col-md-3 col-6">
+                    <label for="adults">Adults</label>
+                    <input type="number" name="adults" id="adults" class="form-control" min="1" max="20" value="2"
+                      required="">
+                  </div>
+                  <div class="col-lg-auto col-md-3 col-6">
+                    <label for="children">Children</label>
+                    <input type="number" name="children" id="children" class="form-control" min="0" max="20" value="0">
+                  </div>
+                  <div class="col-lg-auto col-md-12">
+                    <button type="submit" class="btn-search"><i class="bi bi-search me-2"></i>Find Tours</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="row justify-content-center mt-4">
+          <div class="col-xl-10 col-lg-12">
+            <div class="stats-row" data-aos="fade-up" data-aos-delay="400">
+              <div class="stat-item">
+                <i class="bi bi-geo-alt-fill"></i>
+                <span><strong>120+</strong> Destinations</span>
+              </div>
+              <div class="stat-item">
+                <i class="bi bi-people-fill"></i>
+                <span><strong>45K+</strong> Travelers</span>
+              </div>
+              <div class="stat-item">
+                <i class="bi bi-star-fill"></i>
+                <span><strong>4.9</strong> Rating</span>
+              </div>
+              <div class="stat-item">
+                <i class="bi bi-award-fill"></i>
+                <span><strong>15+</strong> Awards</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Travel Hero Section -->
+
+    <!-- Why Us Section -->
+    <section id="why-us" class="why-us section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <!-- About Area -->
+        <div class="row g-5 align-items-center intro-area">
+
+          <!-- Image Column -->
+          <div class="col-lg-5" data-aos="fade-right" data-aos-delay="200">
+            <div class="image-block">
+              <img src="assets/img/travel/showcase-7.webp" alt="Explore the World" class="img-fluid">
+              <div class="experience-tag">
+                <i class="bi bi-trophy-fill"></i>
+                <div>
+                  <strong>15+ Years</strong>
+                  <span>Industry Excellence</span>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Image Column -->
+
+          <!-- Content Column -->
+          <div class="col-lg-7" data-aos="fade-left" data-aos-delay="300">
+            <div class="intro-content">
+              <span class="label-tag">About Us</span>
+              <h3>Crafting Memorable Journeys Across India &amp; Nepal</h3>
+              <p>Whether you are riding through the high passes of Ladakh, seeking blessings at Kedarnath, or relaxing
+                on the beaches of Goa, we curate seamless trips tailored to your pace.</p>
+              <p>Our local experts handle permits, verified mountain and coastal stays, and trusted transfers so every
+                journey is stress-free.</p>
+
+              <div class="highlight-points">
+                <div class="row g-3">
+                  <div class="col-sm-6">
+                    <div class="point-item">
+                      <i class="bi bi-check2-square"></i>
+                      <span>Local guides across India &amp; Nepal</span>
+                    </div>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="point-item">
+                      <i class="bi bi-check2-square"></i>
+                      <span>Custom mountain, beach &amp; yatra plans</span>
+                    </div>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="point-item">
+                      <i class="bi bi-check2-square"></i>
+                      <span>24/7 on-trip traveler assistance</span>
+                    </div>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="point-item">
+                      <i class="bi bi-check2-square"></i>
+                      <span>Transparent INR package pricing</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="review-strip">
+                <img src="assets/img/travel/misc-square-14.webp" alt="Traveler" class="img-fluid">
+                <div class="review-info">
+                  <div class="stars">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <span>4.8/5</span>
+                  </div>
+                  <p>"Truly exceptional service!"</p>
+                </div>
+              </div>
+
+            </div>
+          </div><!-- End Content Column -->
+
+        </div><!-- End About Area -->
+
+        <!-- Differentiators -->
+        <div class="differentiators-area" data-aos="fade-up" data-aos-delay="200">
+          <div class="diff-header text-center">
+            <span class="label-tag-center">Why Choose Us</span>
+            <h3>The Advantages We Bring</h3>
+            <p>Trusted planning, local expertise, and curated stays across every region of India and Nepal</p>
+          </div>
+
+          <div class="row g-4">
+
+            <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="250">
+              <div class="diff-card">
+                <div class="diff-icon">
+                  <i class="bi bi-compass"></i>
+                </div>
+                <div class="diff-body">
+                  <h4>Guided Exploration</h4>
+                  <p>Travel with experienced Himalayan trek leaders, cultural storytellers, and verified local drivers.
+                  </p>
+                </div>
+              </div>
+            </div><!-- End Differentiator Item -->
+
+            <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="300">
+              <div class="diff-card">
+                <div class="diff-icon">
+                  <i class="bi bi-heart-fill"></i>
+                </div>
+                <div class="diff-body">
+                  <h4>Tailored Attention</h4>
+                  <p>Personalized itineraries for family vacations, honeymooners, solo backpackers, and senior
+                    pilgrimages.</p>
+                </div>
+              </div>
+            </div><!-- End Differentiator Item -->
+
+            <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="350">
+              <div class="diff-card">
+                <div class="diff-icon">
+                  <i class="bi bi-lightning-charge-fill"></i>
+                </div>
+                <div class="diff-body">
+                  <h4>Seamless Permits &amp; Stays</h4>
+                  <p>We handle Ladakh Inner Line Permits, Kedarnath Yatra registrations, and handpicked boutique hotels.
+                  </p>
+                </div>
+              </div>
+            </div><!-- End Differentiator Item -->
+
+            <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="400">
+              <div class="diff-card">
+                <div class="diff-icon">
+                  <i class="bi bi-globe-americas"></i>
+                </div>
+                <div class="diff-body">
+                  <h4>Pan-India &amp; Nepal Network</h4>
+                  <p>From Kashmir and Uttarakhand to Goa, Kerala, Rajasthan, and Kathmandu, we have you covered.</p>
+                </div>
+              </div>
+            </div><!-- End Differentiator Item -->
+
+          </div>
+        </div><!-- End Differentiators -->
+
+      </div>
+
+    </section><!-- /Why Us Section -->
+
+    <!-- Featured Destinations Section -->
+    <section id="featured-destinations" class="featured-destinations section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Featured Destinations</h2>
+        <p>Handpicked Indian and Nepalese getaways across mountains, beaches, and sacred shrines</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-4">
+
+          <div class="col-lg-8 col-md-7" data-aos="zoom-in" data-aos-delay="150">
+            <div class="spot-card spot-featured">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pangong_Tso_Lake,_Ladakh.jpg?width=1000" alt="Leh-Ladakh" class="img-fluid" loading="lazy">
+              <div class="spot-gradient"></div>
+              <div class="spot-tags">
+                <span class="tag-pill">Mountains</span>
+                <span class="tag-pill vibrant">Tourist Fav</span>
+              </div>
+              <div class="spot-details">
+                <span class="trip-count"><i class="bi bi-compass"></i> 14 Expeditions</span>
+                <h3>Leh-Ladakh, Jammu &amp; Kashmir</h3>
+                <p>Traverse dramatic Himalayan passes, turquoise Pangong Lake, and serene Buddhist monasteries.</p>
+                <a href="destinations.html" class="discover-link">Discover More <i class="bi bi-chevron-right"></i></a>
+              </div>
+            </div>
+          </div><!-- End Spot Card -->
+
+          <div class="col-lg-4 col-md-5" data-aos="zoom-in" data-aos-delay="250">
+            <div class="spot-card spot-featured">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kedarnath_Temple.jpg?width=1000" alt="Kedarnath" class="img-fluid" loading="lazy">
+              <div class="spot-gradient"></div>
+              <div class="spot-tags">
+                <span class="tag-pill special">Religious</span>
+              </div>
+              <div class="spot-details">
+                <span class="trip-count"><i class="bi bi-compass"></i> 9 Expeditions</span>
+                <h3>Kedarnath, Uttarakhand</h3>
+                <p>Experience divine serenity at the sacred Jyotirlinga nestled high in the Garhwal Himalayas.</p>
+                <a href="destinations.html" class="discover-link">Discover More <i class="bi bi-chevron-right"></i></a>
+              </div>
+            </div>
+          </div><!-- End Spot Card -->
+
+          <div class="col-lg-4 col-md-5" data-aos="fade-up" data-aos-delay="200">
+            <div class="spot-card">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Palolem_Beach,_South_Goa.jpg?width=1000" alt="Goa" class="img-fluid" loading="lazy">
+              <div class="spot-gradient"></div>
+              <div class="spot-tags">
+                <span class="tag-pill">Beaches</span>
+              </div>
+              <div class="spot-details">
+                <span class="trip-count"><i class="bi bi-compass"></i> 16 Expeditions</span>
+                <h3>Goa</h3>
+                <p>Sun-drenched beaches, palm-lined shores, heritage forts, and vibrant coastal culture.</p>
+                <a href="destinations.html" class="discover-link">Discover More <i class="bi bi-chevron-right"></i></a>
+              </div>
+            </div>
+          </div><!-- End Spot Card -->
+
+          <div class="col-lg-8 col-md-7" data-aos="fade-up" data-aos-delay="300">
+            <div class="spot-card">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dal_Lake,_Srinagar,_Kashmir.jpg?width=1000" alt="Kashmir" class="img-fluid" loading="lazy">
+              <div class="spot-gradient"></div>
+              <div class="spot-tags">
+                <span class="tag-pill vibrant">Top Rated</span>
+                <span class="tag-pill">Mountains</span>
+              </div>
+              <div class="spot-details">
+                <span class="trip-count"><i class="bi bi-compass"></i> 15 Expeditions</span>
+                <h3>Srinagar &amp; Gulmarg, Kashmir</h3>
+                <p>Stay on classic Dal Lake houseboats and explore snow-kissed meadows in Gulmarg and Pahalgam.</p>
+                <a href="destinations.html" class="discover-link">Discover More <i class="bi bi-chevron-right"></i></a>
+              </div>
+            </div>
+          </div><!-- End Spot Card -->
+
+          <div class="col-lg-6 col-md-6" data-aos="fade-down" data-aos-delay="250">
+            <div class="spot-card">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pokhara_and_Phewa_Lake.jpg?width=1000" alt="Nepal" class="img-fluid" loading="lazy">
+              <div class="spot-gradient"></div>
+              <div class="spot-tags">
+                <span class="tag-pill">Mountains</span>
+                <span class="tag-pill special">Religious</span>
+              </div>
+              <div class="spot-details">
+                <span class="trip-count"><i class="bi bi-compass"></i> 11 Expeditions</span>
+                <h3>Kathmandu &amp; Pokhara, Nepal</h3>
+                <p>Explore ancient Pashupatinath temples, Himalayan viewpoints, and lakeside tranquility in Pokhara.</p>
+                <a href="destinations.html" class="discover-link">Discover More <i class="bi bi-chevron-right"></i></a>
+              </div>
+            </div>
+          </div><!-- End Spot Card -->
+
+          <div class="col-lg-6 col-md-6" data-aos="fade-down" data-aos-delay="350">
+            <div class="spot-card">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hawa_Mahal_Jaipur.jpg?width=1000" alt="Jaipur and Udaipur" class="img-fluid" loading="lazy">
+              <div class="spot-gradient"></div>
+              <div class="spot-tags">
+                <span class="tag-pill">Heritage</span>
+                <span class="tag-pill vibrant">Tourist Fav</span>
+              </div>
+              <div class="spot-details">
+                <span class="trip-count"><i class="bi bi-compass"></i> 13 Expeditions</span>
+                <h3>Jaipur &amp; Udaipur, Rajasthan</h3>
+                <p>Discover royal palaces, hilltop forts, and timeless desert hospitality in Rajasthan.</p>
+                <a href="destinations.html" class="discover-link">Discover More <i class="bi bi-chevron-right"></i></a>
+              </div>
+            </div>
+          </div><!-- End Spot Card -->
+
+        </div>
+
+        <div class="help-banner" data-aos="fade-up" data-aos-delay="400">
+          <div class="row align-items-center">
+            <div class="col-lg-1 col-md-2 d-none d-md-flex justify-content-center">
+              <div class="banner-icon">
+                <i class="bi bi-globe-americas"></i>
+              </div>
+            </div>
+            <div class="col-lg-7 col-md-5">
+              <div class="banner-text">
+                <h4>Looking for Your Perfect Getaway?</h4>
+                <p>Let our seasoned travel advisors craft a personalized itinerary tailored to your dreams and budget.
+                </p>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-5 text-md-end">
+              <div class="banner-actions">
+                <a href="destinations.html" class="action-btn filled">Browse All Spots</a>
+                <a href="contact.html" class="action-btn outlined">Speak with Us</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Featured Destinations Section -->
+
+    <!-- Featured Tours Section -->
+    <section id="featured-tours" class="featured-tours section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Featured Tours</h2>
+        <p>Curated India &amp; Nepal packages with stays, local transport, and permits included</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-4">
+
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="150">
+            <div class="tour-card">
+              <div class="row g-0">
+                <div class="col-md-5">
+                  <div class="tour-img-wrap">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pangong_Tso_Lake,_Ladakh.jpg?width=1000" alt="Leh-Ladakh Tour" class="img-fluid" loading="lazy">
+                    <span class="tour-label">Top Rated</span>
+                  </div>
+                </div>
+                <div class="col-md-7">
+                  <div class="tour-body">
+                    <div class="tour-price-tag">₹24,500</div>
+                    <h5>Ladakh Pangong &amp; Nubra Expedition</h5>
+                    <ul class="tour-meta-list">
+                      <li><i class="bi bi-clock"></i> 7 Days</li>
+                      <li><i class="bi bi-pin-map"></i> Leh-Ladakh</li>
+                    </ul>
+                    <p>Cross Khardung La, camp near Nubra sand dunes, and wake up beside the crystal waters of Pangong
+                      Tso.</p>
+                    <div class="tour-bottom">
+                      <div class="tour-stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                        <span>4.8</span>
+                      </div>
+                      <a href="contact.html" class="book-link">Book / Inquire <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Card -->
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+            <div class="tour-card">
+              <div class="row g-0">
+                <div class="col-md-5">
+                  <div class="tour-img-wrap">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Palolem_Beach,_South_Goa.jpg?width=1000" alt="Goa Beach Escape" class="img-fluid" loading="lazy">
+                    <span class="tour-label hot">Hot Deal</span>
+                  </div>
+                </div>
+                <div class="col-md-7">
+                  <div class="tour-body">
+                    <div class="tour-price-tag">₹12,500</div>
+                    <h5>Goa Coastal &amp; Heritage Escape</h5>
+                    <ul class="tour-meta-list">
+                      <li><i class="bi bi-clock"></i> 5 Days</li>
+                      <li><i class="bi bi-pin-map"></i> North &amp; South Goa</li>
+                    </ul>
+                    <p>Relax at Palolem and Baga beaches, explore Old Goa basilicas, and enjoy a sunset Mandovi river
+                      cruise.</p>
+                    <div class="tour-bottom">
+                      <div class="tour-stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <span>4.9</span>
+                      </div>
+                      <a href="contact.html" class="book-link">Book / Inquire <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Card -->
+
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="150">
+            <div class="tour-card">
+              <div class="row g-0">
+                <div class="col-md-5">
+                  <div class="tour-img-wrap">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kedarnath_Temple.jpg?width=1000" alt="Kedarnath Yatra" class="img-fluid" loading="lazy">
+                    <span class="tour-label cultural">Religious</span>
+                  </div>
+                </div>
+                <div class="col-md-7">
+                  <div class="tour-body">
+                    <div class="tour-price-tag">₹16,900</div>
+                    <h5>Kedarnath &amp; Badrinath Dham Yatra</h5>
+                    <ul class="tour-meta-list">
+                      <li><i class="bi bi-clock"></i> 6 Days</li>
+                      <li><i class="bi bi-pin-map"></i> Uttarakhand</li>
+                    </ul>
+                    <p>Guided spiritual journey from Haridwar with Yatra registration, comfortable stays, and trek/heli
+                      assistance.</p>
+                    <div class="tour-bottom">
+                      <div class="tour-stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                        <span>4.7</span>
+                      </div>
+                      <a href="contact.html" class="book-link">Book / Inquire <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Card -->
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+            <div class="tour-card">
+              <div class="row g-0">
+                <div class="col-md-5">
+                  <div class="tour-img-wrap">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pokhara_and_Phewa_Lake.jpg?width=1000" alt="Nepal Tour" class="img-fluid" loading="lazy">
+                    <span class="tour-label limited">Limited</span>
+                  </div>
+                </div>
+                <div class="col-md-7">
+                  <div class="tour-body">
+                    <div class="tour-price-tag">₹22,000</div>
+                    <h5>Nepal Himalayan &amp; Temple Trail</h5>
+                    <ul class="tour-meta-list">
+                      <li><i class="bi bi-clock"></i> 8 Days</li>
+                      <li><i class="bi bi-pin-map"></i> Kathmandu &amp; Pokhara</li>
+                    </ul>
+                    <p>Visit Pashupatinath, Swayambhunath, and Sarangkot sunrise over the Annapurna range with lakeside
+                      stays.</p>
+                    <div class="tour-bottom">
+                      <div class="tour-stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <span>4.8</span>
+                      </div>
+                      <a href="contact.html" class="book-link">Book / Inquire <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Card -->
+
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="150">
+            <div class="tour-card">
+              <div class="row g-0">
+                <div class="col-md-5">
+                  <div class="tour-img-wrap">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dal_Lake,_Srinagar,_Kashmir.jpg?width=1000" alt="Kashmir Valley" class="img-fluid" loading="lazy">
+                    <span class="tour-label new">Tourist Fav</span>
+                  </div>
+                </div>
+                <div class="col-md-7">
+                  <div class="tour-body">
+                    <div class="tour-price-tag">₹21,500</div>
+                    <h5>Kashmir Paradise Valley Tour</h5>
+                    <ul class="tour-meta-list">
+                      <li><i class="bi bi-clock"></i> 6 Days</li>
+                      <li><i class="bi bi-pin-map"></i> Srinagar &amp; Gulmarg</li>
+                    </ul>
+                    <p>Enjoy a romantic shikara ride on Dal Lake, Mughal Gardens, Gulmarg Gondola, and Pahalgam valleys.
+                    </p>
+                    <div class="tour-bottom">
+                      <div class="tour-stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <span>4.9</span>
+                      </div>
+                      <a href="contact.html" class="book-link">Book / Inquire <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Card -->
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+            <div class="tour-card">
+              <div class="row g-0">
+                <div class="col-md-5">
+                  <div class="tour-img-wrap">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dashashwamedh_Ghat,_Varanasi.jpg?width=1000" alt="Varanasi & Ayodhya" class="img-fluid" loading="lazy">
+                    <span class="tour-label adventure">Spiritual</span>
+                  </div>
+                </div>
+                <div class="col-md-7">
+                  <div class="tour-body">
+                    <div class="tour-price-tag">₹11,800</div>
+                    <h5>Varanasi &amp; Ayodhya Sacred Journey</h5>
+                    <ul class="tour-meta-list">
+                      <li><i class="bi bi-clock"></i> 5 Days</li>
+                      <li><i class="bi bi-pin-map"></i> Uttar Pradesh</li>
+                    </ul>
+                    <p>Experience Kashi Vishwanath Darshan, sunrise boat rides on the Ganga, Sarnath, and Ram Mandir in
+                      Ayodhya.</p>
+                    <div class="tour-bottom">
+                      <div class="tour-stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                        <span>4.7</span>
+                      </div>
+                      <a href="contact.html" class="book-link">Book / Inquire <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Card -->
+
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="150">
+            <div class="tour-card">
+              <div class="row g-0">
+                <div class="col-md-5">
+                  <div class="tour-img-wrap">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Backwaters_of_Alleppey.jpg?width=1000" alt="Kerala Backwaters" class="img-fluid" loading="lazy">
+                    <span class="tour-label popular">Popular</span>
+                  </div>
+                </div>
+                <div class="col-md-7">
+                  <div class="tour-body">
+                    <div class="tour-price-tag">₹18,900</div>
+                    <h5>Kerala Backwaters &amp; Munnar Retreat</h5>
+                    <ul class="tour-meta-list">
+                      <li><i class="bi bi-clock"></i> 7 Days</li>
+                      <li><i class="bi bi-pin-map"></i> Kerala</li>
+                    </ul>
+                    <p>Drift through Alleppey houseboats, misty Munnar tea estates, and the coastal cliffs of Varkala.
+                    </p>
+                    <div class="tour-bottom">
+                      <div class="tour-stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                        <span>4.8</span>
+                      </div>
+                      <a href="contact.html" class="book-link">Book / Inquire <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Card -->
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+            <div class="tour-card">
+              <div class="row g-0">
+                <div class="col-md-5">
+                  <div class="tour-img-wrap">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Radhanagar_Beach,_Havelock_Island,_Andaman,_India.jpg?width=1000" alt="Andaman Islands" class="img-fluid" loading="lazy">
+                    <span class="tour-label luxury">Beaches</span>
+                  </div>
+                </div>
+                <div class="col-md-7">
+                  <div class="tour-body">
+                    <div class="tour-price-tag">₹26,400</div>
+                    <h5>Andaman Island Coral Getaway</h5>
+                    <ul class="tour-meta-list">
+                      <li><i class="bi bi-clock"></i> 6 Days</li>
+                      <li><i class="bi bi-pin-map"></i> Port Blair &amp; Havelock</li>
+                    </ul>
+                    <p>Cruise to Havelock &amp; Neil Islands, scuba dive in crystal lagoons, and watch sunset at
+                      Radhanagar Beach.</p>
+                    <div class="tour-bottom">
+                      <div class="tour-stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <span>5.0</span>
+                      </div>
+                      <a href="contact.html" class="book-link">Book / Inquire <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Card -->
+
+        </div>
+
+        <div class="text-center mt-5" data-aos="zoom-in" data-aos-delay="300">
+          <a href="destinations.html" class="browse-all-btn"><i class="bi bi-compass me-2"></i>Explore All
+            Destinations</a>
+        </div>
+
+      </div>
+
+    </section><!-- /Featured Tours Section -->
+
+    <!-- Testimonials Home Section -->
+    <section id="testimonials-home" class="testimonials-home section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Traveler Stories</h2>
+        <p>Hear from explorers who traveled across Ladakh, Kashmir, Kedarnath, Goa, and Nepal with us</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": 1,
+              "spaceBetween": 30,
+              "breakpoints": {
+                "768": {
+                  "slidesPerView": 2
+                },
+                "1200": {
+                  "slidesPerView": 3
+                }
+              },
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              },
+              "navigation": {
+                "nextEl": ".swiper-button-next",
+                "prevEl": ".swiper-button-prev"
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="review-card" data-aos="zoom-in" data-aos-delay="100">
+                <div class="reviewer-photo">
+                  <img src="assets/img/person/person-m-3.webp" class="img-fluid" alt="">
+                </div>
+                <div class="review-body">
+                  <i class="bi bi-quote quote-decor"></i>
+                  <p>Our 7-day Leh-Ladakh trip was seamless! Permits, oxygen support, and Pangong camp stays were all
+                    arranged.</p>
+                  <div class="rating">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                      class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  </div>
+                  <h3>Rohan Mehta</h3>
+                  <span class="role">Mumbai, India</span>
+                </div>
+              </div>
+            </div><!-- End Review Card -->
+
+            <div class="swiper-slide">
+              <div class="review-card" data-aos="zoom-in" data-aos-delay="200">
+                <div class="reviewer-photo">
+                  <img src="assets/img/person/person-f-8.webp" class="img-fluid" alt="">
+                </div>
+                <div class="review-body">
+                  <i class="bi bi-quote quote-decor"></i>
+                  <p>Took my parents for the Kedarnath Yatra. Travely handled registration and stays with such care and
+                    warmth.</p>
+                  <div class="rating">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                      class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  </div>
+                  <h3>Ananya Sharma</h3>
+                  <span class="role">Bengaluru, India</span>
+                </div>
+              </div>
+            </div><!-- End Review Card -->
+
+            <div class="swiper-slide">
+              <div class="review-card" data-aos="zoom-in" data-aos-delay="300">
+                <div class="reviewer-photo">
+                  <img src="assets/img/person/person-m-7.webp" class="img-fluid" alt="">
+                </div>
+                <div class="review-body">
+                  <i class="bi bi-quote quote-decor"></i>
+                  <p>Kathmandu and Pokhara in Nepal were magical. The sunrise over the Annapurnas is something I will
+                    never forget.</p>
+                  <div class="rating">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                      class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                  </div>
+                  <h3>Vikram Nair</h3>
+                  <span class="role">New Delhi, India</span>
+                </div>
+              </div>
+            </div><!-- End Review Card -->
+
+            <div class="swiper-slide">
+              <div class="review-card" data-aos="zoom-in" data-aos-delay="400">
+                <div class="reviewer-photo">
+                  <img src="assets/img/person/person-f-2.webp" class="img-fluid" alt="">
+                </div>
+                <div class="review-body">
+                  <i class="bi bi-quote quote-decor"></i>
+                  <p>Our Kashmir family trip to Srinagar and Gulmarg was effortless. The Dal Lake houseboat was the
+                    highlight!</p>
+                  <div class="rating">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                      class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  </div>
+                  <h3>Priya Kapoor</h3>
+                  <span class="role">Pune, India</span>
+                </div>
+              </div>
+            </div><!-- End Review Card -->
+
+          </div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section><!-- /Testimonials Home Section -->
+
+    <!-- Call To Action Section -->
+    <section id="call-to-action" class="call-to-action section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
+            <div class="cta-content">
+              <span class="tagline">Embark on a Journey</span>
+              <h2>Unleash Your Wanderlust Today</h2>
+              <p>Immerse yourself in extraordinary landscapes, vibrant cultures, and curated experiences designed to
+                transform the way you see the world. Every expedition is crafted with passion and precision.</p>
+              <div class="cta-actions">
+                <a href="destinations.html" class="btn-explore">Discover Journeys</a>
+                <a href="contact.html" class="btn-outline-cta">Build Your Itinerary</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="300">
+            <div class="cta-image">
+              <img src="assets/img/travel/misc-12.webp" class="img-fluid" alt="">
+              <div class="image-accent-border"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row gy-4 mt-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="col-lg-6 col-md-6">
+            <div class="highlight-card">
+              <div class="card-icon">
+                <i class="bi bi-globe2"></i>
+              </div>
+              <div class="card-text">
+                <h4>75+ Destinations</h4>
+                <p>Venture into remarkable locations spanning every corner of the globe</p>
+              </div>
+            </div>
+          </div><!-- End Highlight Card -->
+
+          <div class="col-lg-6 col-md-6">
+            <div class="highlight-card">
+              <div class="card-icon">
+                <i class="bi bi-shield-check"></i>
+              </div>
+              <div class="card-text">
+                <h4>Verified &amp; Protected</h4>
+                <p>Journey confidently with our comprehensive protection program</p>
+              </div>
+            </div>
+          </div><!-- End Highlight Card -->
+
+          <div class="col-lg-6 col-md-6">
+            <div class="highlight-card">
+              <div class="card-icon">
+                <i class="bi bi-headset"></i>
+              </div>
+              <div class="card-text">
+                <h4>Always Available</h4>
+                <p>Expert guidance and assistance accessible around the clock</p>
+              </div>
+            </div>
+          </div><!-- End Highlight Card -->
+
+          <div class="col-lg-6 col-md-6">
+            <div class="highlight-card">
+              <div class="card-icon">
+                <i class="bi bi-tag"></i>
+              </div>
+              <div class="card-text">
+                <h4>Unbeatable Value</h4>
+                <p>Premium experiences at exceptional rates with member-only perks</p>
+              </div>
+            </div>
+          </div><!-- End Highlight Card -->
+        </div>
+
+        <div class="counter-strip" data-aos="zoom-in" data-aos-delay="400">
+          <div class="row">
+            <div class="col-lg-3 col-6">
+              <div class="counter-block">
+                <i class="bi bi-people"></i>
+                <span class="counter-number purecounter" data-purecounter-start="0" data-purecounter-end="18500"
+                  data-purecounter-duration="2"></span>
+                <span class="counter-text">Satisfied Explorers</span>
+              </div>
+            </div><!-- End Counter Block -->
+
+            <div class="col-lg-3 col-6">
+              <div class="counter-block">
+                <i class="bi bi-geo-alt"></i>
+                <span class="counter-number purecounter" data-purecounter-start="0" data-purecounter-end="28"
+                  data-purecounter-duration="2"></span>
+                <span class="counter-text">States &amp; Nepal</span>
+              </div>
+            </div><!-- End Counter Block -->
+
+            <div class="col-lg-3 col-6">
+              <div class="counter-block">
+                <i class="bi bi-star"></i>
+                <span class="counter-number purecounter" data-purecounter-start="0" data-purecounter-end="97"
+                  data-purecounter-duration="2"></span>
+                <span class="counter-text">Approval Rating</span>
+              </div>
+            </div><!-- End Counter Block -->
+
+            <div class="col-lg-3 col-6">
+              <div class="counter-block">
+                <i class="bi bi-calendar-check"></i>
+                <span class="counter-number purecounter" data-purecounter-start="0" data-purecounter-end="15"
+                  data-purecounter-duration="2"></span>
+                <span class="counter-text">Years of Expertise</span>
+              </div>
+            </div><!-- End Counter Block -->
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Call To Action Section -->
+
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+
+    <div class="container">
+      <div class="row gy-3">
+        <div class="col-lg-3 col-md-6 d-flex">
+          <i class="bi bi-geo-alt icon"></i>
+          <div class="address">
+            <h4>Address</h4>
+            <p>42 Connaught Place, Block B</p>
+            <p>New Delhi, DL 110001</p>
+            <p></p>
+          </div>
+
+        </div>
+
+        <div class="col-lg-3 col-md-6 d-flex">
+          <i class="bi bi-telephone icon"></i>
+          <div>
+            <h4>Contact</h4>
+            <p>
+              <strong>Phone:</strong> <span>+91 98110 55488</span><br>
+              <strong>Email:</strong> <span>hello@travelyindia.com</span><br>
+            </p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 d-flex">
+          <i class="bi bi-clock icon"></i>
+          <div>
+            <h4>Opening Hours</h4>
+            <p>
+              <strong>Mon-Sat:</strong> <span>9AM - 9PM IST</span><br>
+              <strong>Sunday</strong>: <span>10AM - 5PM IST</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h4>Follow Us</h4>
+          <div class="social-links d-flex">
+            <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">Travely</strong> <span>All Rights Reserved</span></p>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you've purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> & <a href="https://inboxforms.com">Inbox
+          Forms</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
